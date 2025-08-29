@@ -1,0 +1,505 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F1F0EA;
+}
+
+header {
+    background-color: #E0DDCF;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header.navbar {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    padding: 10px;
+    min-height: 80vh; 
+    width: 100%;
+}
+
+h1 {
+    font-family: Title_Font, sans-serif;
+}
+
+h3 {
+    font-family: Title_Font, sans-serif;
+}
+
+#heroSection {
+    background-color: #F1F0EA;
+}
+
+#speicialitySection {
+    background-color: #f9f9f9;
+}
+
+#specialistBox {
+    background-color: #F1F0EA;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 4px 4px 0px #d2d1cc;
+}
+
+#specialistText {
+    margin: 0px;
+    padding: 8px 0px 8px 0px;
+}
+
+#locationSection {
+    background-color: #F1F0EA;
+}
+
+#doctorReviewSection {
+    background-color: #f9f9f9;
+}
+
+#doctorSearchButton {
+    border: 2px solid#07070A;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background-color: #f9f9f9;
+    margin-left: 5px;
+}
+
+.searchIcon {
+    width: 20px;
+    height: 20px;
+    margin: 5px;
+}
+
+#doctorInputDiv {
+    display: flex;
+    position: relative;
+    width: 100%;
+    align-items: center;
+}
+
+#doctorNameField {
+    border: 2px solid#07070A;
+    border-radius: 20px;
+    width: 100%;
+    padding-left: 10px;
+    padding-right: 30px;  
+    flex: 1; 
+}
+
+#searchSuggestions {
+    position: absolute;
+    background-color: #f9f9f9;
+    max-height: 130px;
+    overflow-y: auto;
+}
+
+#doctorSearchClearButton {
+    position: absolute;
+    right: 40px;
+    top: 40%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333333;
+    border-radius: 50%;
+    font-size: 16px;
+}
+
+#doctorFeedbackDiv {
+    border: 2px solid#07070A;
+    border-radius: 10px;
+    height: 40vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px;
+    align-items: center;
+}
+
+.suggestionText {
+    padding: 8px;
+    cursor: pointer;
+}
+
+#doctorFeedback {
+    height: 100%;
+}
+
+.customScroll::-webkit-scrollbar-button {
+    height: 0;
+    display: none;
+}
+
+.reviewBox {
+
+}
+
+.reviewHeader {
+    display: flex;
+    justify-content: space-between;
+}
+
+.reviewDescription {
+    margin: 0px;
+}
+
+#thumbsIcon {
+    width: 50px;
+    height: 50px;
+}
+
+#bookingSection {
+    background-color: #F1F0EA;
+}
+
+h1 {
+    font-size: 2rem; 
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 0.8rem;
+}
+
+
+@media (min-width: 576px) {
+    h1 {
+        font-size: 3rem;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    p {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 4rem;
+    }
+    h2 {
+        font-size: 3rem;
+    }
+    p {
+        font-size: 1.4rem;
+    }
+}
+
+@media (min-width: 992px) {
+    h1 {
+        font-size: 4.5rem;
+    }
+    h2 {
+        font-size: 3.5rem;
+    }
+    p {
+        font-size: 1.6rem;
+    }
+}
+
+@media (min-width: 1224px) {
+    h1 {
+        font-size: 5rem;
+    }
+    h2 {
+        font-size: 4rem;
+    }
+    p {
+        font-size: 1.8rem;
+    }
+}
+
+#bookButton {
+    font-size: 1.5rem;
+    color: #07070A;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid #FF7E47;
+    background-color: #F1F0EA;
+    box-shadow: 3px 3px #FF7E47;
+    cursor: pointer;
+    margin: 0px;
+    right: 0;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+#bookButton:active {
+    box-shadow: none;
+    transform: translate(3px, 3px);
+}
+
+#map {
+    height: 500px;
+    width: 100%;
+}
+
+@font-face {
+    font-family: 'Title_Font';
+    src: url('Geoform-Bold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* From Uiverse.io by Nawsome */ 
+.loadingspinner {
+  --square: 26px;
+  --offset: 30px;
+  --duration: 2.4s;
+  --delay: 0.2s;
+  --timing-function: ease-in-out;
+  --in-duration: 0.4s;
+  --in-delay: 0.1s;
+  --in-timing-function: ease-out;
+  width: calc( 3 * var(--offset) + var(--square));
+  height: calc( 2 * var(--offset) + var(--square));
+  padding: 0px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.loadingspinner div {
+  display: inline-block;
+  background: darkorange;
+    /*background: var(--text-color);*/
+    /*box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.4);*/
+  border: none;
+  border-radius: 2px;
+  width: var(--square);
+  height: var(--square);
+  position: absolute;
+  padding: 0px;
+  margin: 0px;
+  font-size: 6pt;
+  color: black;
+}
+
+.loadingspinner #square1 {
+  left: calc( 0 * var(--offset) );
+  top: calc( 0 * var(--offset) );
+  animation: square1 var(--duration) var(--delay) var(--timing-function) infinite,
+               squarefadein var(--in-duration) calc(1 * var(--in-delay)) var(--in-timing-function) both;
+}
+
+.loadingspinner #square2 {
+  left: calc( 0 * var(--offset) );
+  top: calc( 1 * var(--offset) );
+  animation: square2 var(--duration) var(--delay) var(--timing-function) infinite,
+              squarefadein var(--in-duration) calc(1 * var(--in-delay)) var(--in-timing-function) both;
+}
+
+.loadingspinner #square3 {
+  left: calc( 1 * var(--offset) );
+  top: calc( 1 * var(--offset) );
+  animation: square3 var(--duration) var(--delay) var(--timing-function) infinite,
+               squarefadein var(--in-duration) calc(2 * var(--in-delay)) var(--in-timing-function) both;
+}
+
+.loadingspinner #square4 {
+  left: calc( 2 * var(--offset) );
+  top: calc( 1 * var(--offset) );
+  animation: square4 var(--duration) var(--delay) var(--timing-function) infinite,
+               squarefadein var(--in-duration) calc(3 * var(--in-delay)) var(--in-timing-function) both;
+}
+
+.loadingspinner #square5 {
+  left: calc( 3 * var(--offset) );
+  top: calc( 1 * var(--offset) );
+  animation: square5 var(--duration) var(--delay) var(--timing-function) infinite,
+               squarefadein var(--in-duration) calc(4 * var(--in-delay)) var(--in-timing-function) both;
+}
+
+@keyframes square1 {
+  0% {
+    left: calc( 0 * var(--offset) );
+    top: calc( 0 * var(--offset) );
+  }
+
+  8.333% {
+    left: calc( 0 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  100% {
+    left: calc( 0 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+}
+
+@keyframes square2 {
+  0% {
+    left: calc( 0 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  8.333% {
+    left: calc( 0 * var(--offset) );
+    top: calc( 2 * var(--offset) );
+  }
+
+  16.67% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 2 * var(--offset) );
+  }
+
+  25.00% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  83.33% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  91.67% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 0 * var(--offset) );
+  }
+
+  100% {
+    left: calc( 0 * var(--offset) );
+    top: calc( 0 * var(--offset) );
+  }
+}
+
+@keyframes square3 {
+  0%,100% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  16.67% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  25.00% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 0 * var(--offset) );
+  }
+
+  33.33% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 0 * var(--offset) );
+  }
+
+  41.67% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  66.67% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  75.00% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 2 * var(--offset) );
+  }
+
+  83.33% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 2 * var(--offset) );
+  }
+
+  91.67% {
+    left: calc( 1 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+}
+
+@keyframes square4 {
+  0% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  33.33% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  41.67% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 2 * var(--offset) );
+  }
+
+  50.00% {
+    left: calc( 3 * var(--offset) );
+    top: calc( 2 * var(--offset) );
+  }
+
+  58.33% {
+    left: calc( 3 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  100% {
+    left: calc( 3 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+}
+
+@keyframes square5 {
+  0% {
+    left: calc( 3 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  50.00% {
+    left: calc( 3 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  58.33% {
+    left: calc( 3 * var(--offset) );
+    top: calc( 0 * var(--offset) );
+  }
+
+  66.67% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 0 * var(--offset) );
+  }
+
+  75.00% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+
+  100% {
+    left: calc( 2 * var(--offset) );
+    top: calc( 1 * var(--offset) );
+  }
+}
+
+@keyframes squarefadein {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.0;
+  }
+
+  100% {
+    transform: scale(1.0);
+    opacity: 1.0;
+  }
+}
